@@ -29,4 +29,7 @@ I have changed the epoch from 3 to 10 in order to see the sufficient changes in 
 Finally I have plotted my output in the form of images in order to see whether the images are shown in the order that's mentioned in the dataset or not.
 
 
+### OBSERVATIONS:
 Everything looks perfect, hence the fashion mnist dataset's results are giving almost an accuracy of 90% with minor changes and the output images are apt to the output predictions made.
+* When the _epoch value increases_, the _accuracy of the model increases_
+* _CNN_ can be used in image classification for _various_ _data_ _sets_
