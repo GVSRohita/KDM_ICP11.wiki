@@ -15,6 +15,7 @@ CNN or Conventional Neural Network is one of the techniques used for image class
 
 ### METHOD FOLLOWED:
 The method followed in order to complete ICP is as follows:
+
 **Step 1:**
 First I have chosen fashion mnist data set in order to perform the rest of the tasks. The description of the data set is given below:
 
