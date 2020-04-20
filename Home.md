@@ -32,6 +32,12 @@ I have changed the epoch from 3 to 10 in order to see the sufficient changes in 
 ![Screen Shot 2020-04-19 at 6 28 18 PM](https://user-images.githubusercontent.com/22124420/79703047-c74dce80-826e-11ea-90d3-71b3804e6d02.png)
 
 **Step 4:**
+Then, I have the model predictions and the corresponding labels in order to test whether the model is accurate in predicting the test data.
+
+![Screen Shot 2020-04-19 at 6 28 26 PM](https://user-images.githubusercontent.com/22124420/79703049-c7e66500-826e-11ea-838e-15e092a7746a.png)
+![Screen Shot 2020-04-19 at 6 28 34 PM](https://user-images.githubusercontent.com/22124420/79703050-c87efb80-826e-11ea-8be8-e0cbf84d6911.png)
+
+**Step 5:**
 Finally I have plotted my output in the form of images in order to see whether the images are shown in the order that's mentioned in the dataset or not.
 
 ![Screen Shot 2020-04-19 at 6 29 00 PM](https://user-images.githubusercontent.com/22124420/79703051-c87efb80-826e-11ea-881c-ed5084bbbf95.png)
@@ -45,12 +51,3 @@ Everything looks perfect, hence the fashion mnist dataset's results are giving a
 
 * When the _epoch value increases_, the _accuracy of the model increases_
 * _CNN_ can be used in image classification for _various_ _data_ _sets_
-
-
-
-
-![Screen Shot 2020-04-19 at 6 28 26 PM](https://user-images.githubusercontent.com/22124420/79703049-c7e66500-826e-11ea-838e-15e092a7746a.png)
-![Screen Shot 2020-04-19 at 6 28 34 PM](https://user-images.githubusercontent.com/22124420/79703050-c87efb80-826e-11ea-8be8-e0cbf84d6911.png)
-
-
-
